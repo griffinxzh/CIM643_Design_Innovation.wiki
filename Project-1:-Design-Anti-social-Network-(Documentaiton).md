@@ -16,17 +16,18 @@ Nowadays people are too addicted to there smart phones. The project is to build 
 
 
 ### 🍀Basic Concepts:
-([Food Forest](https://en.wikipedia.org/wiki/Forest_gardening))
+[Food Forest](https://en.wikipedia.org/wiki/Forest_gardening)
+[Roof Garden](https://en.wikipedia.org/wiki/Roof_garden)
 
 
 
 ### 🍀Discussion Documentation (08/31)
 In this discussion, we did some research (randomly surf the internet), and we found there are some organizations closely related to our topic.
 
-([Florida Food & Farm](http://floridafoodandfarm.com/featured/growing-miamis-food-forests-schools/))
+[Florida Food & Farm](http://floridafoodandfarm.com/featured/growing-miamis-food-forests-schools/)
 
 
-([The Education Fund - Food Forest for Schools](https://www.educationfund.org/what-we-do/programs/food-forests-for-schools/))
+[The Education Fund - Food Forest for Schools](https://www.educationfund.org/what-we-do/programs/food-forests-for-schools/)
 
 
 
