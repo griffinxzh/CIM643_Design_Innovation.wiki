@@ -12,20 +12,20 @@ In this discussion, we did some research (randomly surf the internet), and we fo
 
 _______________________________________________
 
-### 🍀Documentation in class (08/27)
-#### Brief
+## 🍀Documentation in class (08/27)
+### Brief
 During the class, Professor Tran assigned us with some topics, including education, health, environment issues, job opportunities, etc. They are all everyday issues that everyone's concerned with. We did brainstorming as a class scale, and came up with **problems/barriers/challenges** where people faced in those topics and **people who are concerned with(stakeholders)**, as well as **how to improve the current situation**. Those ideas are written on the note stickers and  covers different aspects, later we are divided into groups according to the topics each of us is interested in. I chose to work on _a sustainable living project_ and go further on brainstorming with my team members, Nicole Andujar and Juniette Fiore.
 
-#### Further Brainstorming
+### Further Brainstorming
 
 
 
 
-#### Project name:
+### Project name:
 GreenLyfe (TBD)
 
 
-#### Goal:
+### Goal:
  To bring people who wanna be sustainable on their food sources together through gardening as well as to educate people about growing their own food and to build up a community.
 
 By connecting people with different skill and background, people can provide assistant to each other and learn from each other.
