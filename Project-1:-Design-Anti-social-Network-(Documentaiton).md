@@ -1,6 +1,11 @@
 Documentation by Zihan Xu
 
+## 🍀Documentation in class (09/10)
+### ➢ BRIEF
+In today's class we learned about how to make a persona/empathy maps. The process is, first, assuming there's a collage girl Suzy, and putting ourselves in her shoes and imaging what she is SEEING, THINKING, FEELING and DOING in her daily life.
+![empathy map1](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/Empathy%20map1.jpg?raw=true)
 
+__________________________________________________
 ## 🍀Discussion Documentation (08/31)
 
 ### ➢ BRIEF
@@ -160,5 +165,4 @@ During the class, Professor Tran assigned us with some topics, including educati
 ![Problems/challenges/barriers](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/problems.JPG?raw=true)
 ![Stakeholders](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/stakeholders.JPG?raw=true)
 ![How to improve](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/how%20to%20increase.JPG?raw=true)
-
 
