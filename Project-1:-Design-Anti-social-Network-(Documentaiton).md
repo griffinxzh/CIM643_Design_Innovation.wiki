@@ -3,32 +3,32 @@ Documentation by Zihan Xu
 
 ## 🍀Discussion Documentation (08/31)
 
-### ➢ Brief:
+### ➢ BRIEF
 Today our team had some further discussion about our project. First of all, based on previous brainstorming, we determined that we're going to build up _**GreenLyfe**_, a community to bring people together through gardening, educational courses like agriculture, etc. It offers more job opportunities as well. Besides, we summarized the stakeholder map and contact some people as our interviewees.
 
 
-### ➢ Project Name:
+### ➢ PROJECT NAME
 GreenLyfe (TBD)
 
 
-### ➢ Initial Problems:
+### ➢ INITIAL PROBLEMS
 1. Information spread out. There are too much information (whether it’s useful or not) out there and there’s no such thing as a “all-in-one” place for people to learn about gardening, healthy lifestyle, etc.
 
 2. Nowadays people are too addicted to there smart phones. The project is to build up a community in order to advocate people to communicate face to face rather than spending too much time on connecting through the phone.
 
 
-### ➢ Stakeholder Map:
+### ➢ STAKEHOLDER MAP
 ![Stakeholder Map](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/Stakeholder%20Map.jpg?raw=true)
 
 
-### ➢ Goal:
+### ➢ PROJECT GOALS
  1. To bring people who wanna be sustainable on their food sources together through gardening as well as to educate people about growing their own food and to build up a community.
 
  2. By connecting people with different skill and background, people can assist and learn from each other.
 
 
 
-### ➢ Basic Concepts:
+### ➢ BASIC CONCEPTS
 
 [Food Forest](https://en.wikipedia.org/wiki/Forest_gardening)
 [Roof Garden](https://en.wikipedia.org/wiki/Roof_garden)
@@ -40,7 +40,7 @@ In this discussion, we did some research (randomly surf the internet), and we fo
 [The Education Fund - Food Forest for Schools](https://www.educationfund.org/what-we-do/programs/food-forests-for-schools/)
 
 
-### ➢ Interviews
+### ➢ INTERVIEWS
 #### 🔸List of the interviewees
 * Carolina Alzate - _Permaculture System Designer_
 * Emiliano Camargo -  _Nutritionist and Permaculture System Designer for Schools_
@@ -149,6 +149,7 @@ ________
 -  A6:I would prefer actually meeting these people and working together with them in the garden. That sounds more of an engaging activity.
 
 
+
 _______________________________________________
 
 ## 🍀Documentation in class (08/27)
@@ -159,6 +160,5 @@ During the class, Professor Tran assigned us with some topics, including educati
 ![Problems/challenges/barriers](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/problems.JPG?raw=true)
 ![Stakeholders](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/stakeholders.JPG?raw=true)
 ![How to improve](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/how%20to%20increase.JPG?raw=true)
-
 
 
