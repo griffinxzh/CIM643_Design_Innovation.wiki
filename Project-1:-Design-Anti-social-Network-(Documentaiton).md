@@ -3,28 +3,29 @@ Documentation by Zihan Xu
 
 ## 🍀Discussion Documentation (08/31)
 
-### ➢ Brief
-Today our team had some further discussion about our project. Based on previous brainstorming, we determined that we're going to build up a community _**GreenLyfe**_, which is a community to bring people together through gardening, educational courses about agriculture, etc. Secondly it offers more job opportunities as well. Besides, we summarized the stakeholder map and contact some people as our interviewees.
+### ➢ Brief:
+Today our team had some further discussion about our project. First of all, based on previous brainstorming, we determined that we're going to build up _**GreenLyfe**_, a community to bring people together through gardening, educational courses like agriculture, etc. It offers more job opportunities as well. Besides, we summarized the stakeholder map and contact some people as our interviewees.
 
 
-### ➢ Project name:
+### ➢ Project Name:
 GreenLyfe (TBD)
 
 
-### ➢ Stakeholder Map
+### ➢ Initial Problems:
+1. Information spread out. There are too much information (whether it’s useful or not) out there and there’s no such thing as a “all-in-one” place for people to learn about gardening, healthy lifestyle, etc.
+
+2. Nowadays people are too addicted to there smart phones. The project is to build up a community in order to advocate people to communicate face to face rather than spending too much time on connecting through the phone.
+
+
+### ➢ Stakeholder Map:
 ![Stakeholder Map](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/Stakeholder%20Map.jpg?raw=true)
 
 
 ### ➢ Goal:
- To bring people who wanna be sustainable on their food sources together through gardening as well as to educate people about growing their own food and to build up a community.
+ 1. To bring people who wanna be sustainable on their food sources together through gardening as well as to educate people about growing their own food and to build up a community.
 
-By connecting people with different skill and background, people can provide assistant to each other and learn from each other.
+ 2. By connecting people with different skill and background, people can assist and learn from each other.
 
-
-
-### ➢ Initial Problems:
-Information spread out. There are too much information (whether it’s useful or not) out there and there’s no such thing as a “all-in-one” place for people to learn about gardening, healthy lifestyle, etc.
-Nowadays people are too addicted to there smart phones. The project is to build up a community in order to advocate people to communicate face to face rather than spending too much time on connecting through the phone.
 
 
 ### ➢ Basic Concepts:
@@ -39,6 +40,115 @@ In this discussion, we did some research (randomly surf the internet), and we fo
 [The Education Fund - Food Forest for Schools](https://www.educationfund.org/what-we-do/programs/food-forests-for-schools/)
 
 
+### ➢ Interviews
+#### 🔸List of the interviewees
+* Carolina Alzate - _Permaculture System Designer_
+* Emiliano Camargo -  _Nutritionist and Permaculture System Designer for Schools_
+* Ian Pagan-Roig -   _Farmer/Owner of Finca el Josco Bravo_
+* Jijun Qiu -  _Home Gardener_
+* Hanlun Chen -  _Majoring in Nutrition_
+* Aishwarya Navale -  _Vegetarian_
+* Joseph Farrell -  Aquaponics Gardener
+* Karla Torres -  Home Gardener
+* Paulina Tuckler -  Garden Club Volunteer
+
+#### 🔸Sample of Questions
+* What kinds of features would you like to see on this app?
+* What is a regenerative permaculture system?
+* What have been some of the challenges that you’ve come across? 
+* How are kids in school reacting to this kind of activities?
+* How can people get more involved into learning about these systems?
+* When did you start growing your own food?
+* Where did  you learn to grow your own food?
+* What problems did you encounter in the beginning?
+* Why did you become a vegetarian?
+* What do you think about an app that will help connect you with other people who are also interested in growing their own food?
+* What is aquaponics?
+
+#### 🔸My interviews
+##### 🔹Jijun Qiu - _Home Gardener_
+* Why did you start growing your own food?
+I got plenty of time after retired, that’s why I start growing vegetables in my homeyard. I even rent another yard from my neighborhood to plant more. The second reason is gardening is a good way to exercise, since that I lack time to exercise when I was at work. Besides, we didn’t spray pesticide in our home garden, so there’s no worry about poisonous pesticide residue comparing to those vegetables purchased from the market.
+
+
+* What was the process of starting your own garden? 
+Find a proper place. At first it was on my roof (because I live in the top floor of the building and I own that roof), after some time I found that I could only grow food in flower pots since that the roof is made of cement and some soil erosion issue, so I decided to rent the yard from the neighbors who lived in the first floor.
+Reclaim the waste land: Although we had the yard, the soil there is still to tight to grow vegetables, so we need to loosen it with a spade.
+Plough the land: After loosening the soil, the stones and pebbles as well as the weeds needed to be sort out of the soil.
+Air-dry: the yards needed to be air-dried in the sun for some time, and it would be ready to sow.
+Cultivate: plant seeds in the yard.
+
+
+* Where did you learn how to take care of your different plants?
+First of all I learned that from my parents and my grandparents, since that they worked as amatuer farmers. Besides I also search for informations on the internet.
+
+
+* What problems did you encounter in the beginning?
+I was lucky that I had my farmer parents and grandparents as my tutor, however, there are not that professional so sometimes I had to figure things myself. Besides uncontrollable problems may occur, for example, the low sprout rate, the pests (since I didn’t want to apply too much pesticides), and watering routine is actually exhausting.
+
+
+* What pests do you get in your garden and what did you do about it?
+During the spring time there are some white moth flew around in the yard, and they were actually laying eggs. As a result, green worms crawled everywhere on the plants. Since that it was a small yard, I often caught those worms myself to guarantee that there are no pesticide there, because personally speaking, I’d rather let those worms eat part of my plant than eat those pesticide residue myself.
+
+
+
+* How would you feel if there was a community garden in your neighborhood?
+I’d be glad to have a community like that around! I enjoy running a garden myself, however, I seldom meet those who shares the same hobby with me while living in a big city. So it would be great for people like me to communicate and learn.
+
+* What do you think about an app that will help connect you with other people who are also interested in growing their own food?
+I like to run a home garden and communicate with people about it online. It’s better to have both real community and virtual community. I wish that the organizer of this community could hold more activities which advocate people to communicate in real life.
+_______
+
+##### 🔹Hanlun Chen - _Majoring in Nutrition_
+* What do you do as a nutritionist?
+A nutritionist’s job is to educate people about the nutrition-related knowledge, moreover, to help customizing diet routines for those who are in need. Basically there are to categories: the public nutritionist and the private nutritionist. The difference between them is that whether or not to consider the problem of most people’s insufficient intake or over take in of each nutrient.
+ 
+
+* What is the role you play in the sustainable-living/green industry?
+If you are talking about the organic food issue, personally speaking, the nutrition in those “organic product” is no difference comparing with the ordinary ones. The main differences are the producing technology, in other words, whether to apply pesticides or not. As is known to all, pesticide residue may cause health problems as well as the environmental pollution. In all words, a nutritionist doesn’t play an important role in the organic food industry.
+ 
+
+
+* What problems you may face working as a nutritionist in current situation (notify country)?
+Nowadays, it is acknowledged that a nutritionist plays an significant role both in public health and the recovery of some special patients. However, in China, the importance of nutritionists are no aware by most people, moreover, there are some people have biased opinions about the nutritionists that they make up fake facts. This is because the information spread out like we mentioned in our project goal (e.g.: some of the articles about nutrition posted in WeChat Moments or Weibo are not entirely true but they’re still out there and shared by numbers of people) and it’s hard to tell whether it’s true or not. Besides, food safety problems still exist. Anyway, from my perspective, people needs to be educated, and there will be more people paying attention to their health on nutrition problems in the future.
+ 
+
+
+* Do you think people are aware of the importance of your role?
+As people paying more attention of the nutrition issue as well as their health, “food” is not only what we live on, but also stands for being happy. So someday in the future our nutritionists will gain more respect an support among people.
+
+* Do you think people should get more education about nutrition?
+It is necessary. In Canada there are more and more students from other departments are willing to take courses in our department of nutrition. Besides, there’s a increasing number of people working out at gyms regularly, and they all understand that diet is of vital importance and even more important than exercise. So taking nutrition courses is helpful when they purchasing some health care product without being cheated by fake advertisements.
+
+
+* How would you feel if there was a community garden (food forest) in your neighborhood? 
+From my perspective, nowadays most vegetables and fruits are planted, watered, and harvested by machine (to “manufacture”) in order to guarantee the output. Most plants can be only in certain areas because of the weather. What we are talking about here, the “GreenLyfe Community”, is more like a private garden with more than gardeners. The community can’t intervene or replace the traditional agriculture industry (with theSOP by machine, the strict management, and the advanced technology), but they can be a supplement. The pesticide residue, as we mentioned before, may cause healthy problems to human body, but it doesn’t necessarily means that agriculture products without applying pesticides are healthier or more productive, due to the inevitable and uncontrollable fact that there may be toxic substances in the air or soil. The private garden or the “GreenLyfe” could be hobbies, but they can’t replace the traditional agriculture.
+
+
+* How would you want to contribute? What activities would you like it to have?
+(ask more related questions according to their answer)
+To teach people about the food industry and nutrition. The educational courses are something necessary, without which ordinary people are easily cheated by some so called “experts said” articles. I wish there should be course of lectures regularly.
+
+________
+##### 🔹Aishwarya Navale - _Vegetarian_
+* Why did you become a vegan/vegetarian?
+- I would not want to kill animals for having my meals. Religion also plays a role in my decision.
+
+* What problems do you face as a vegetarian currently?
+- I don’t get much options of vegetarian food when I visit a restaurant here. It becomes a problem and I can’t enjoy dinners outside with my friends.
+
+* Have you worried about food supply?
+- No! I get food from Asian supermarkets. I cook at home.
+
+* How would you feel if there was a community garden in your neighborhood? How much would you like to join? 
+- Yes, I would love it. I will love to work for helping people grow vegetables. There should be gardening and a cooking station there. I would be happy to have a garden + vegetarian restaurant that are run by these gardeners.
+
+* How would you want to contribute? What activities would you like it to have?
+- I would love to contribute in helping the gardeners take care of the plants. I love also love to work for designing the garden.
+
+* What do you think about an app that will help connect you with other people who are also interested in growing their own food?
+-  I would prefer actually meeting these people and working together with them in the garden. That sounds more of an engaging activity.
+
 
 _______________________________________________
 
@@ -50,9 +160,6 @@ During the class, Professor Tran assigned us with some topics, including educati
 ![Problems/challenges/barriers](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/problems.JPG?raw=true)
 ![Stakeholders](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/stakeholders.JPG?raw=true)
 ![How to improve](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/how%20to%20increase.JPG?raw=true)
-
-
-
 
 
 
