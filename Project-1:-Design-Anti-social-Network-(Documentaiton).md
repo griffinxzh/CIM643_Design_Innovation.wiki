@@ -1,7 +1,12 @@
 
 ## 🍀Documentation in class (09/17)
 ### ➢ BRIEF
-In this class we shared our personas and 
+In this class we shared our personas with other groups and exchange some constructive advice.
+Besides, we did the Rose, Thorn and Bud practices for our Project Precedents.
+
+### ➢ ROSE, THORN, AND BUD
+Rose, Thorn and Bud is "a technique for identifying things as positive, negative, or having potential"(Innovation for People- Handbook of Human-Centered Design Methods, LUMA INSTITUDE™). We analysed our each of our project precedents and list them as an inspiration to our GreenLyfe community.
+![Rose Thorn Bud](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Rose,%20Thorn,%20Bud/Rose%20thorn%20bud.jpg?raw=true)
 __________________________________________________
 ## 🍀Discussion Documentation (09/15)
 ### ➢ BRIEF
@@ -36,9 +41,7 @@ Vegetable Tree is currently the number one selling app for gardening in the app 
 Happy farm was a popular online game in 2007 in China. In that game each player(farmer) has his own online garden to plant food, they need to water them, pull the weeds, as well as apply pesticide regularly. Players can harvest food after they are ripe, they can also send friend request to other players, once 2 players are friends in that game, they can help each other to water their garden, meanwhile they are allowed to steal some food from each other. 
 ![Happy Farm](https://www.hahatai.com/sites/default/files/u1031/4ad0cbb7eade2.jpg)
 
-### ➢ ROSE, THORN, AND BUD
-Rose, Thorn and Bud is "a technique for identifying things as positive, negative, or having potential"(Innovation for People- Handbook of Human-Centered Design Methods, LUMA INSTITUDE™). We analysed our each of our project precedents and list them as an inspiration to our GreenLyfe community.
-![Rose Thorn Bud](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Rose,%20Thorn,%20Bud/Rose%20thorn%20bud.jpg?raw=true)
+
 __________________________________________________
 ## 🍀Documentation in class (09/10)
 ### ➢ BRIEF
