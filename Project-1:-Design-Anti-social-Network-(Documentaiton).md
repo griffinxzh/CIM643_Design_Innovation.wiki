@@ -38,7 +38,7 @@ GreenLyfe (TBD)
 
 
 ### ➢ STAKEHOLDER MAP
-![Stakeholder Map](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/Stakeholder%20Map.jpg?raw=true)
+![Stakeholder Map](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Problems%20&%20Stakeholders/Stakeholder%20Map.jpg?raw=true)
 
 
 ### ➢ PROJECT GOALS
@@ -177,7 +177,7 @@ _______________________________________________
 During the class, Professor Tran assigned us with some topics, including education, health, environment issues, job opportunities, etc. They are all everyday issues that everyone's concerned with. We did brainstorming as a class scale, and came up with **problems/barriers/challenges** where people faced in those topics and **people who are concerned with(stakeholders)**, as well as **how to improve the current situation**. Those ideas are written on the note stickers and  covers different aspects, later we are divided into groups according to the topics each of us is interested in. I chose to work on **_a sustainable living project_** and go further on brainstorming with my team members, Nicole Andujar and Juniette Fiore.
 
 ### ➢ Further Brainstorming
-![Problems/challenges/barriers](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/problems.JPG?raw=true)
-![Stakeholders](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/stakeholders.JPG?raw=true)
-![How to improve](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/pix%20(08:27)/how%20to%20increase.JPG?raw=true)
+![Problems/challenges/barriers](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Problems%20&%20Stakeholders/problems.JPG?raw=true)
+![Stakeholders](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Problems%20&%20Stakeholders/stakeholders.JPG?raw=true)
+![How to improve](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Problems%20&%20Stakeholders/how%20to%20increase.JPG?raw=true)
 
