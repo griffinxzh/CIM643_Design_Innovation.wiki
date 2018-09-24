@@ -1,11 +1,17 @@
+
+## 🍀Documentation in class (09/17)
+### ➢ BRIEF
+In this class we shared our personas and 
+__________________________________________________
 ## 🍀Discussion Documentation (09/15)
 ### ➢ BRIEF
-Today we finished the empathy mapping of three imaginary potential users of GreenLyfe who are from different backgrounds.
+Today we finished the empathy mapping of three imaginary potential users of GreenLyfe who are from different backgrounds. Besides we found several project precedents for our GreenLyfe.
 
+### ➢ EMPATHY MAPPING
+Imaginary potential users:
 1. Jane: a 25-year-old grad student who loves cooking, and she's living on budget.
 2. Robert: a 35-year-old married man who enjoys spending time with his family.
 3. Sharon: a 65-year-old retired housewife who holds a Ph.D degree in Food Science.
-### ➢ EMPATHY MAPPING
 ![Emp Map- Jane](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Empathy%20Maps/emp%20map-Jane.JPG?raw=true)
 ![Emp Map- Robert](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Empathy%20Maps/emp%20map-Robert.JPG?raw=true)
 ![Emp Map- Sharon](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Empathy%20Maps/emp%20map-%20Sharon.jpg?raw=true)
