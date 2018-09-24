@@ -1,11 +1,26 @@
+## 🍀Discussion Documentation(09/21)
+### ➢ BRIEF
+**Looking, Understanding, and Making** is the common method of user-centered design, according to _LUMA INSTITUDE™_. **Looking** is the preparation work, "_the methods observing human experience_", to decide what problems we are dealing with; **Understanding** is the process where we analysing and summarizing the data we collected. 
+We're currently still in the step **Understanding**, which includes many differend methods like making the stakeholder maps and interviewing with potential users/stakeholders. 
 
+This week we create the user scenarios and Bull's Eye Diagramming.
+
+### ➢ SCENARIOS
+![Jane](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Bull%20eye%20&%20Scenario/Jane.JPG?raw=true)
+![Robert]( https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Bull%20eye%20&%20Scenario/Robert.JPG?raw=true)
+![Sharon](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Bull%20eye%20&%20Scenario/Sharon.jpg?raw=true)
+
+### ➢ Bull Eye Diagramming
+Bull Eye Diagramming is a design thinking method, in which those funtion of the project (the GreenLyfe App) is listed on a target-like graphic. Those most significant features are placed at the centerd area, and the less important ones are written on the farther area.
+![Bull Eye](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Bull%20eye%20&%20Scenario/Bull%20Eye.jpg?raw=true)
+__________________
 ## 🍀Documentation in class (09/17)
 ### ➢ BRIEF
 In this class we shared our personas with other groups and exchange some constructive advice.
 Besides, we did the Rose, Thorn and Bud practices for our Project Precedents.
 
 ### ➢ ROSE, THORN, AND BUD
-Rose, Thorn and Bud is "a technique for identifying things as positive, negative, or having potential"(Innovation for People- Handbook of Human-Centered Design Methods, LUMA INSTITUDE™). We analysed our each of our project precedents and list them as an inspiration to our GreenLyfe community.
+Rose, Thorn and Bud is "a technique for identifying things as positive, negative, or having potential"(_Innovation for People- Handbook of Human-Centered Design Methods, LUMA INSTITUDE™_). We analysed our each of our project precedents and list them as an inspiration to our GreenLyfe community.
 ![Rose Thorn Bud](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Rose,%20Thorn,%20Bud/Rose%20thorn%20bud.jpg?raw=true)
 __________________________________________________
 ## 🍀Discussion Documentation (09/15)
