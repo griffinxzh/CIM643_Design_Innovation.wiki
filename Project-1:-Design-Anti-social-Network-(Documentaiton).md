@@ -6,8 +6,11 @@ We're currently still in the step **Understanding**, which includes many differe
 This week we create the user scenarios and Bull's Eye Diagramming.
 
 ### ➢ SCENARIOS
+🔸Jane
 ![Jane](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Bull%20eye%20&%20Scenario/Jane.JPG?raw=true)
+🔸Robert
 ![Robert]( https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Bull%20eye%20&%20Scenario/Robert.JPG?raw=true)
+🔸Sharon
 ![Sharon](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Bull%20eye%20&%20Scenario/Sharon.jpg?raw=true)
 
 ### ➢ Bull Eye Diagramming
