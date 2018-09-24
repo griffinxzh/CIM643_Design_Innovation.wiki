@@ -1,5 +1,19 @@
-Documentation by Zihan Xu
+## 🍀Discussion Documentation (09/15)
+### ➢ BRIEF
+Today we finished the empathy mapping of three imaginary potential users of GreenLyfe who are from different backgrounds.
 
+1. Jane: a 25-year-old grad student who loves cooking, and she's living on budget.
+2. Robert: a 35-year-old married man who enjoys spending time with his family.
+3. Sharon: a 65-year-old retired housewife who holds a Ph.D degree in Food Science.
+### ➢ EMPATHY MAPPING
+![3 Empathy Maps](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Empathy%20Maps/3%20empathy%20map.jpg?raw=true)
+
+### ➢ PERSONAS
+We converted each person's map into one persona.
+![Jane](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Personas/Persona-Jane.jpg?raw=true)
+![Robert](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Personas/Persona-Robert.jpg?raw=true)
+![Sharon](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Personas/Persona-Sharon.jpg?raw=true)
+__________________________________________________
 ## 🍀Documentation in class (09/10)
 ### ➢ BRIEF
 In today's class we learned about how to make a persona/empathy maps. The process is, first, assuming there's a collage girl Suzy, and putting ourselves in her shoes and imaging what she is SEEING, THINKING, FEELING and DOING in her daily life.
