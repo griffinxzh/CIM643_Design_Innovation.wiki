@@ -14,7 +14,7 @@ This week we create the user scenarios and Bull's Eye Diagramming.
 ![Sharon](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Bull%20eye%20&%20Scenario/Sharon.jpg?raw=true)
 
 ### ➢ Bull Eye Diagramming
-Bull Eye Diagramming is a design thinking method, in which those funtion of the project (the GreenLyfe App) is listed on a target-like graphic. Those most significant features are placed at the centerd area, and the less important ones are written on the farther area.
+Bull Eye Diagramming is a design thinking method, in which those funtion of the project (the GreenLyfe App) is listed on a target-like graphic. Those most significant features are placed at the center area, and the less important ones are written on the areas farther away from the center.
 ![Bull Eye](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Bull%20eye%20&%20Scenario/Bull%20Eye.jpg?raw=true)
 __________________
 ## 🍀Documentation in class (09/17)
