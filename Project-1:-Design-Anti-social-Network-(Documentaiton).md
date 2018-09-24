@@ -1,3 +1,8 @@
+## 🍀Documentation in Class(09/27)
+### ➢ FEEDBACK
+We might find precedents in the medical area.
+
+____________
 ## 🍀Discussion Documentation(09/21)
 ### ➢ BRIEF
 **Looking, Understanding, and Making** is the common method of user-centered design, according to _LUMA INSTITUDE™_. **Looking** is the preparation work, "_the methods observing human experience_", to decide what problems we are dealing with; **Understanding** is the process where we analysing and summarizing the data we collected. 
