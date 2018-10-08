@@ -1,4 +1,29 @@
-## 🍀Documentation in Class(09/27)
+## 🍀Documentation in Class(10/01)
+### ➢ BRIEF
+Project #1 is about to wrap up. In this class, we present our interactive wireframes to other groups and to professor Clay Ewing, who has never seen our project before.
+
+### ➢ FEEDBACK
+_____________
+## 🍀Discussion Documentation(09/28)
+### ➢ BRIEF
+Today we made further progress on our scenarios we generated last week, and we summarized main features and functions of our GreenLYFE app.
+
+### ➢ WIREFRAMES
+![3 sketches](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Wireframes/3sketches.jpg?raw=true)
+
+### ➢ USER FLOW
+![user flow](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Wireframes/user%20flow.png?raw=true)
+* Log in or Sign in
+* Search for a community garden by location
+* No results → create your own garden
+* Create the checklist for the garden
+* Make the garden public
+* Other users can check the info, join, or donate
+
+
+
+____________
+## 🍀Documentation in Class(09/24)
 ### ➢ FEEDBACK
 We might find precedents in the medical area.
 
