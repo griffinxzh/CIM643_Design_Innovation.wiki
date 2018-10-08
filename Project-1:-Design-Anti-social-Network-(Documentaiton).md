@@ -3,13 +3,25 @@
 Project #1 is about to wrap up. In this class, we present our interactive wireframes to other groups and to professor Clay Ewing, who has never seen our project before.
 
 ### ➢ FEEDBACK
+* the tone of “0 search result“ → “oops, sorry…”
+* Location: drop a  pin, zoom in and out for radius
+* show who donate what
+* Color: contrast
+* Font-size: bigger
+* Make another web based app
+* Checklist: 
+Join a garden/ Start your own garden(it’s a little bit hard for users, they are more likely to join rather than create his own
+* Members post about this garden(eg: pix in different seasons), cuz audience are willing to know how it looks like than read the words description 
+* Access to experts(eg: a chat box teaching people how to plant food)
+
+
 _____________
 ## 🍀Discussion Documentation(09/28)
 ### ➢ BRIEF
 Today we made further progress on our scenarios we generated last week, and we summarized main features and functions of our GreenLYFE app.
 
 ### ➢ WIREFRAMES
-![3 sketches](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Wireframes/3sketches.jpg?raw=true)
+![3 sketches](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Wireframes/3_sketches.jpg?raw=true)
 
 ### ➢ USER FLOW
 ![user flow](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/GreenLyfe/Wireframes/user%20flow.png?raw=true)
