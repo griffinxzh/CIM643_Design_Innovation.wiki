@@ -6,7 +6,8 @@
 
 ## ➢ Project Overview
 ### Purpose
-What is the big-picture goal? How are you trying to change the world? Why is this a problem worth solving? Your purpose should be something your team feel is foundational and constant for the project. Everything else might shift, but the purpose should not change.
+Design a system to enhance how law enforcement and communities in which they police, handle  sexual assault and domestic violence. To break down gender bias and to createa more aware and trauma informed law enforcement-community alliance. 
+
 ### Objective
 The key problem you are trying to address with your design including its intended audience. Identify the scope of the project.
 
@@ -52,7 +53,7 @@ Summarize your team’s heuristic review of existing ‘competitor’ products.
 
 ### User Interviews and Observations
 
-**_🔸 Rosie Hidalgo_**
+**_1. 🔸 Rosie Hidalgo_**
 * Rosie serves as the Senior Director of Public Policy for Casa de Esperanza: National Latin at Network for Healthy Families and Communities (Casa/NLN). 
 * Rosie previously served as the Deputy Director for Policy at the Office on Violence Against Women (OVW) at the U.S. Department of Justice. 
 * Prior to working at OVW, Rosie had worked as the National Policy Director at Casa/NLN and served on the Steering Committee of the National Task Force to End Sexual and Domestic Violence where she played an active role in national advocacy efforts to reauthorize the Violence Against Women Act (VAWA) in 2013. 
@@ -103,18 +104,18 @@ _(Transcribed)_
 
 
 📌CASES & EXAMPLES
- * 🔹 Lanahan case 1999 (HOME TRUTH)
-- 9 times but police didn’t take it seriously
-- 3 kids found murdered by her husband
+ * Lanahan case 1999 (HOME TRUTH)
+    - 9 times but police didn’t take it seriously
+    - 3 kids found murdered by her husband
 
 
 
-* 🔹 2002~2006  Dominica Republic: DVSA/ How to change the laws?
-- How to deal with healthy relationship (young generation
-- To men: you need to be part of the solution
-- Guy took drunk women home: be thought as a prior( which is the unhealthy norm)
-- Get men involved in the program (in both US and Dominica Republic,
-- it’s not enough so far, they thought they need to do more.
+* 2002~2006  Dominica Republic: DVSA/ How to change the laws?
+  - How to deal with healthy relationship (young generation
+  - To men: you need to be part of the solution
+  - Guy took drunk women home: be thought as a prior( which is the unhealthy norm)
+  - Get men involved in the program (in both US and Dominica Republic,
+  - it’s not enough so far, they thought they need to do more.
 
 
 📌CHALLENGE
@@ -126,18 +127,30 @@ _(Transcribed)_
 * How to Maintain Privacy and get data at the same time
 * People get sexual ~ but don’t want to come forward, cuz it’s so traumatic, But as a group (e.g.: 4) people they might more willing to come forward > 1 person alone
 
-##### * Interview: Interviewee Name
-Summarize what you learned and observed for each interview. What did you learn via your interviews? Describe any patterns or general insights you discovered through your interviewing. 
-Interview: Interviewee Name
-Summarize what you learned and observed for each interview. What did you learn via your interviews? Describe any patterns or general insights you discovered through your interviewing. 
-Interview: Interviewee Name
-Summarize what you learned and observed for each interview. What did you learn via your interviews? Describe any patterns or general insights you discovered through your interviewing. 
-Summary of Research Findings
- Then synthesize your findings after conducting the interview here. 
+_______
+**_2. 🔸 Damian Gonzalez_**
+* Damian Gonzalez is a second-year law student at the University of Miami School of Law with an interest in public policy, litigation, and government. He graduated cum laude from the University of Florida with degrees in Journalism and Political Science with an emphasis in American Politics. Damian Gonzalez is a part of the COURAGE in Policing Project works to enhance the law enforcement response to domestic violence and sexual assault, in partnership with community-based organizations, police departments, and national leaders.
+
+#### Interview Questions - Damian
+* What is the COURAGE project’s biggest hurdle? 
+* Could you tell us more about the community kit that is being created through COURAGE?
+* What is COURAGE doing to help create resources for SA/DV victims and outreach for the community? What resources stand out to you? What do you believe could be worked on the most for improvement?
+* How does COURAGE plan to implement their community outreach survey into daily life? What is the biggest challenge to implementation?
+* What is the biggest improvement that you would like to see within LEA’s policies and responses to allegations of sexual assault and domestic violence?
+* How have law enforcement agencies reacted to policy changes that were proposed in the past? What is the roadblock between the policies being proposed and implementation? This can be at any level (local, state, federal).
+During the roundtable meeting, there was a lot of talk about “a trauma informed way to deal with victims”, in what ways is trauma being studied and understood? 
+* How effective are community-based domestic violence prevention and intervention networks at preventing violence and helping victims? As in, how does the presence of a strong community generally affect the cases of domestic violence and sexual assault locally?
+* How effectively are victims connected to the services that they need? How often is there follow up to these victims?
+* How do we reach out to communities in advance? (During the roundtable meeting, it was brought up that in some communities there are issues with going to the police or seeking any kind of refuge for sexual assault “it’s considered a crime in itself to tell someone”, how do we tackle this issue?)
+* How do we as a community create more of an aware and intersectional gender lens? What is the greatest barrier to tackling this issue?
+
+#### Interview Findings and Observations
+
+
 
 
-Modeling
-Audience
+## ➢ Modeling
+### Audience
 Who are you targeting with your design solution? (This should be at least alluded to in the Objective section and then further described here.)
 Personas
 Persona Name
