@@ -4,10 +4,10 @@
 <br>**Date Last Updated:**	Oct 22th, 2018</br>
 
 
-### ➢ Project Overview
-#### Purpose
+## ➢ Project Overview
+### Purpose
 What is the big-picture goal? How are you trying to change the world? Why is this a problem worth solving? Your purpose should be something your team feel is foundational and constant for the project. Everything else might shift, but the purpose should not change.
-#### Objective
+### Objective
 The key problem you are trying to address with your design including its intended audience. Identify the scope of the project.
 
 Example structure: “For (your target consumers) who (have a specific need or opportunity), 
@@ -20,10 +20,8 @@ Item number 3 would be here...
 And so forth.
 
 <br>
-### ➢ Research</br>
-#### Audit of Design Precedents
-
-
+## ➢ Research</br>
+### Audit of Design Precedents
 
 #### [🔹Gender Equality Index(Data Visualization) ](https://eige.europa.eu/gender-equality-index/2015)
 _(Client: European Institute for Gender Equality/EIGE)_
@@ -45,18 +43,90 @@ This project aims to break the gender stereotypes by designing a AI-assisted use
 Although this interaction design project didn’t directly address the DV/SA problem, it is a good example of stopping the gender bias in our daily lives.  Since that almost everyone needs voice assistants, the “stop gender bias” campaign can get a lot of people involved, so it has a long-term influence  in changing the our “social-norm” as Rosie indicated.
 
 
-#### Heuristic Review
+### Heuristic Review
 Summarize your team’s heuristic review of existing ‘competitor’ products.
-Stakeholders
-Include a summary of key stakeholders including your Stakeholder Mapping diagram.
-User Interviews and Observations
-Outline your interview process. How did you select your interviewees? Which stakeholder group(s) are they part of? Who are they demographically? 
 
-Interview Questions
-List the questions you prepared ahead of the interview. You may not ask all these questions to each interviewee but think of this as your bank of prepared questions. If you find that during the interview, you have pressing questions that are not in this list, definitely ask them. Completing this ahead of time ensures you are prepared to have a productive interview.
-Interview Findings and Observations
-You should use interview worksheet(s) to help design the interviews and take notes. Keep these sheets for your reference, scan/take photos of them for your online documentation and to share with your team members. Include links and thumbnail images to them here.
-Interview: Interviewee Name
+### Stakeholders Mapping
+![Stakeholder mapping](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Stakeholder%20Mapping/IMG_7357.JPG?raw=true)
+
+
+### User Interviews and Observations
+
+**_🔸 Rosie Hidalgo_**
+* Rosie serves as the Senior Director of Public Policy for Casa de Esperanza: National Latin at Network for Healthy Families and Communities (Casa/NLN). 
+* Rosie previously served as the Deputy Director for Policy at the Office on Violence Against Women (OVW) at the U.S. Department of Justice. 
+* Prior to working at OVW, Rosie had worked as the National Policy Director at Casa/NLN and served on the Steering Committee of the National Task Force to End Sexual and Domestic Violence where she played an active role in national advocacy efforts to reauthorize the Violence Against Women Act (VAWA) in 2013. 
+* Rosie previously worked at the National Latino Alliance for the Elimination of Domestic Violence and as an attorney at legal services programs for low-income families in New York City and in Northern Virginia. 
+* Rosie, the daughter of immigrants from Cuba, has spent a total of ten years as an adult living in three different countries in Latin America, including living in the Dominican Republic from 2002-2006, where she helped establish and coordinate a community-based domestic violence prevention and intervention network and worked as a consultant for the World Bank on social services reforms. 
+* Rosie received her undergraduate degree from Georgetown University and her law degree from New York University School of Law.  In 2015 Rosie received the 20/20 Vision Award from the American Bar Association Commission on Domestic and Sexual Violence.
+
+#### Interview Questions - Rosie
+* How does gender bias impact policing?
+* What are some of the major gender biases that can be easily identified? 
+* What is the biggest improvement that you would like to see within LEA’s policies and responses to allegations of sexual assault and domestic violence?
+* How can failing to respond appropriately to crimes, harm a particular gender?  
+* What interviewing tactics are there that encourage a victim to participate and provide facts about incidents?
+* What is the biggest improvement that you would like to see within LEA’s policies and responses to allegations of sexual assault and domestic violence?
+* How have law enforcement agencies reacted to policy changes that were proposed in the past? What is the roadblock between the policies being proposed and implementation? This can be at any level (local, state, federal).
+* Why does it seem as though reform regarding sexual assault and domestic violence isn't a high priority for LEAs?
+* How is technology already being used to aid LEA response to sexual assault and domestic violence? In what ways does technology fall short?
+* Once things have been reformed, how do we let victims know that reforms have happened and build up trust in LEAs?
+* How effective are community-based domestic violence prevention and intervention networks at preventing violence and helping victims? As in, how does the presence of a strong community generally affect the cases of domestic violence and sexual assault locally?
+* How effectively are victims connected to the services that they need?
+* How do we as a community create more of an aware and intersectional gender lens? What is the greatest barrier to tackling this issue?
+* Are the victims always aware of the fact that they are sexually assaulted? Are there any situation where victims were not aware of that?
+* What kind of gender bias we are frequently encountered related to DV/SA？And how significant did they undermine the law enforcement to DV/SA?
+* Do you think it is necessary to have liaisons for certain communities (eg: LGBTQ, immigrant)?
+* Do you think the public has enough awareness and right cognition of the DV/SA and how to deal with it?
+* What’s the standard procedure should law enforcement go through to address those incidents? When it comes to intervening * those incidents, does law enforcement have limitations? What are those limitations?
+* Were victims always willing to seek help from law? What made victims reluctant to seek law enforcement assistance in a DV/SA situation?
+* How often do assailants get away with punishments they deserved? 
+* Are the victims’ needs( incl. medical, emotional, safety and other needs)  well taken care of after the trauma immediately? How about 5 years,10 years or longer times later?
+* Are the resources addressing to the victims affordable to most people? 
+* Is there any ways that the law enforcement to DV/SA can reach out to the potential victims in advance, rather than wait until someone is assaulted? Do you think it will help to reduce those incidents?
+
+
+#### Interview Findings and Observations
+_(Transcribed)_
+<br>📌FACT & PROBLEMS</br>
+* Police lost badges b/c of SA
+* People don’t know who to turn to (lost trust)
+* Shelters aren’t gonna eliminate DV/SA 
+* Jail is not the solution either (it leads to other problems)
+
+📌SUGGESTIONS & POSSIBLE DIRECTIONS 
+* Rights comes from below(community), not above
+* Bring them(marginalized communities) to the table to be stakeholders
+* In every culture (e.g.: LGBT & other marginalized community), treat everyone with equal respect
+* To get people relate to resources
+* Social norms needs to be changed(sometime the fault is thought to be on the victim
+
+
+📌CASES & EXAMPLES
+ * 🔹 Lanahan case 1999 (HOME TRUTH)
+- 9 times but police didn’t take it seriously
+- 3 kids found murdered by her husband
+
+
+
+* 🔹 2002~2006  Dominica Republic: DVSA/ How to change the laws?
+- How to deal with healthy relationship (young generation
+- To men: you need to be part of the solution
+- Guy took drunk women home: be thought as a prior( which is the unhealthy norm)
+- Get men involved in the program (in both US and Dominica Republic,
+- it’s not enough so far, they thought they need to do more.
+
+
+📌CHALLENGE
+* How do we fix it without ending the same result
+	- Cuz People say: police make things worse
+	- I want to stop it with out seeing that people in jail
+* Respect those victims who don’t want to police→ build up a society based organization
+* Hackthon (potential tech support)
+* How to Maintain Privacy and get data at the same time
+* People get sexual ~ but don’t want to come forward, cuz it’s so traumatic, But as a group (e.g.: 4) people they might more willing to come forward > 1 person alone
+
+##### * Interview: Interviewee Name
 Summarize what you learned and observed for each interview. What did you learn via your interviews? Describe any patterns or general insights you discovered through your interviewing. 
 Interview: Interviewee Name
 Summarize what you learned and observed for each interview. What did you learn via your interviews? Describe any patterns or general insights you discovered through your interviewing. 
