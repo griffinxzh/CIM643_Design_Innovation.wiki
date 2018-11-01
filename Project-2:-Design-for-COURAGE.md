@@ -45,6 +45,7 @@ Although this interaction design project didn’t directly address the DV/SA pro
 ![ava](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Design%20Precedents/AVA.png?raw=true)
 
 ### Heuristic Review
+(TBD)
 Summarize your team’s heuristic review of existing ‘competitor’ products.
 
 ### Stakeholders Mapping
