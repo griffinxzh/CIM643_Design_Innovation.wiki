@@ -3,13 +3,15 @@
 <br>**Date Created:**       Oct 17th, 2018</br>
 <br>**Date Last Updated:**	Nov 11th, 2018</br>
 
-
+___
+**INDEX**
 <br>➢ [Project Overview](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-project-overview)</br>
 * [Purpose](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#purpose)
 * [Objective](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#objective)
 
 ➢ [Research](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-research) 
 * [Audit of Design Precedents](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#audit-of-design-precedents)
+* [Competitive Analysis](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#competitive-analysis)
 * [Heuristic Review](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#heuristic-review)
 * [Stakeholders Mapping](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#stakeholders-mapping)
 * [User Interviews and Observations](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-interviews-and-observations)
@@ -17,11 +19,11 @@
 ➢ [Modeling](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-modeling)
 * [Audience](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#audience)
 * [Personas](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#personas)
-* [How Might We](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#how-might-we)
+* [IDEO](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#ideo)
 * [Concept Map](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#concept-map)
 
 ➢[Requirement Definition](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-requirements-definition)
-* [User Scenarios](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-scenarios-context-scenarios)
+* [User Scenarios](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-scenarios)
 * [Requirements (Design Considerations)](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#requirements-design-considerations)
 * [Key Functionality](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#key-functionality)
 
@@ -33,7 +35,7 @@
 * [Interactive Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#interactive-mockups)
 
 
-
+___
 ## ➢ Project Overview
 ### Purpose
 Design a system to enhance how law enforcement and communities in which they police, handle  sexual assault and domestic violence. To break down gender bias and to create a more aware and trauma informed law enforcement-community alliance.”
@@ -95,11 +97,11 @@ We went through all the questions and find out something needs to be modified.
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
-
+### Competitive Analysis
+Our greatest competitor is the amount of work police departments already have. With all the meetings and work in general involved in law enforcement agencies, they may not have time to review the public’s suggestions or host a regular live stream.
 
 ### Heuristic Review
-(TBD)
-Summarize your team’s heuristic review of existing ‘competitor’ products.
+There are no existing ‘competitor’ products currently, in the field of technology.
 
 ### Stakeholders Mapping
 ![Stakeholder mapping](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Stakeholder%20Mapping/IMG_7357.JPG?raw=true)
@@ -270,47 +272,96 @@ _(Transcribed)_
 Our audience for the Accountability App are victims of DV/SA who were treated poorly/not taken seriously by law enforcement, law enforcement officers (but mainly police executives), and members of the concerned general public.
 
 ### Personas
+![general](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Personas/General.png?raw=true)
+![chief](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Personas/Chief.png?raw=true)
+![victim](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Personas/Victim.png?raw=true)
+
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+
+
+### IDEO
+#### _Share Inspiring Stories→ Insights_
+![story+ insight](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/IDEO/IDEO.jpg?raw=true)
+
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+
+#### _How Might We_
+How might we encourage communication between homeless shelters and domestic violence shelters? -Use of technology and developing apps for them specifically
+- Use the technology that is already in these shelters to connect people to the resources they need
+How might we educate the community to encourage changes in policy? -Educational videos
+- Advertising in different forms of media
+- Posters
+- Educating people to know what current policies are -Letting people know what changes are being proposed
+How might we educate the community to encourage changes in cultural and social norms? -Educational videos
+- Advertising in different forms of media
+- Posters
+- Changing entertainment media (to stop glorifying DV/SA) -Encouraging communities to hold each other accountable
+How might we educate the community to encourage changes in resources for community and law enforcement?
+- Educating people to know what current policies are
+- Introducing a public forum for police
+- Asking police officers to say what resources they have
+- Having police officers bring in the statistics for cases that they dismiss, in an open public way
+How might we work with law enforcement to improve their practices?
+- Letting the public give feedback on law enforcement practices and policies -Call and response; police should show public what they are doing
+How might we improve our understanding of how marginalized communities deal with DV/SA and interact with law enforcement?
+- Creating a public space where people in marginalized communities (and/or advocates) can speak up
+How might we use technology to reach multiple communities?
+- Give the public access to police statistics over an app -Use the app for public feedback (a public forum)
+
+
 
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
 
-### How Might We
-
 ### Concept Map
-A visual that shows how your ideas/concepts are interrelated (examples).
-This may include representing domain factors beyond individual users and customers.
+![concept map](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Concept%20Map/Concept%20Map.jpg?raw=true)
+We conducted two design methods. One which helped us to visualize our ideas and overall concept was the IDEO’s Brainstorming methods.
+
+This helped us to identify individual users and bring purpose to using our personas in our scenarios that are later discussed in our design document.
+
+These users are intertwined and they all have very different needs that rely on one another. This process allowed us to see that there was a missing link between the community and law enforcement. Law enforcement needs to have a platform to listen to the community and the community needs a platform to have a voice. 
+
+
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
 
 <br>
 ## ➢ Requirements Definition</br>
-### User Scenarios (Context Scenarios)
-Scenarios or stories about the ideal user experiences explain how the product fits into each persona's life and environment, and how it helps them achieve their goals. You should have at least a couple scenarios for each persona.
-Scenario Name
-Describe a sample scenarios for how this product would actually be used and from the perspective of one of your user persona(s). Use visuals including Storyboards and media such as Animatics and other video/time-based media.
-Scenario Name
-Describe a sample scenarios for how this product would actually be used and from the perspective of one of your user persona(s). Use visuals including Storyboards and media such as Animatics and other video/time-based media.
-Scenario Name
-Describe a sample scenarios for how this product would actually be used and from the perspective of one of your user persona(s). Use visuals including Storyboards and media such as Animatics and other video/time-based media.
+### User Scenarios
+
+#### _Victim_
+The victim is seeking advocacy & using the application to report a case:
+![victim](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Scenarios/Victim.png?raw=true)
+
+#### _Public_
+A member of the community looks at the statistics & leaves a suggestion:
+![public](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Scenarios/Public.jpg?raw=true)
+
+#### _Police Officer_
+Police officer is utilizing the Live Stream feature within the application:
+![police](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Scenarios/policeOfficer.png?raw=true)
+
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
 
 ### Requirements (Design Considerations)
-Describe necessary capabilities of the product. What are the key factors that drive your design solution. For example: what are the functional and data needs, user mental models, design imperatives, product vision, business requirements, technology needed? 
-Diagrams are welcome and encouraged throughout this section.
+This app is a platform to enhance the communication between the public and the law enforcement. The main functionalities for a typical member of the public are that they can look at police statistics, leave feedback, and watch the live stream. The main functionalities for a victim/survivor of DV/SA are that they can report how well their case was handled and seek advocacy. The main functionalities for a police executive is that they can read the feedback from the public and start live streams.
 
 ### Key Functionality
 What are the key factors that drive your design solution?
-What should a user be able to do? When (how quickly) can they do it?
-What are key features that the app must have in order for the user to successfully use it?
-What are possible failure conditions and how are they handled?
-What one-time operations are done at the first execution (i.e., after installation)?
-If the user creates entries of any kind (e.g., bookmarks), what are the limitations?
-Generalize these ideas, and be as detailed and thorough as you can—because errors or misunderstandings here will mean extra work and rewriting code down the road.
-What does the application do? What application states (high-level descriptions of core user scenarios) will the user encounter (a) the first time using site, (b) when creating ___, (c) when doing X, Y, or Z)? Consider the type of feedback a user should receive with each event.
+* A member of the public should be able to view statistics & demographics recorded by the police (infographic).
+* A member of the public should be able to view explanations of these stats.
+* A member of the public should be able to submit feedback in a suggestion box format.
+* A victim should be able to use their case number to report if their case was handled well or poorly.
+* A victim should be able to use the application to seek advocacy.
+* A supervising officer should be able to read the reviews from victims.
+* An executive officer should be able to read feedback from the public and from victims in particular.
+* An executive officer should be able to use the application as a front end to set up a live stream with little technical knowledge.
+* A member of the public should be able to use the application as a front end to link to the live streams.
+
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
@@ -322,27 +373,47 @@ What does the application do? What application states (high-level descriptions o
 A detailed model of a product’s content.
  
 ### User Flows
-#### Task Name
-A user flow is the path a user takes through a website to complete a logical task. This are at a much more detailed level than a high-level user scenario. Include the related diagram for this task user flow but also have a full-size, high resolution version in your documentation. Link to this high res version here too.
+#### Member of Public
+The member of the public (including ordinary people and victim) has the access to the statistics that police department posted, and the statistics are how the DV/SA related to several factors like ethnic, income level, educational level,etc. The statistics are displayed in infographics. Member of public can send their suggestions about how policies can be improved or report a case(which they thought was not properly addressed) to the police department via suggestion box and seek advocacy as well, besides they can also watch livestream broadcasted by police and know how the policies has changed.
+![public](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Userflow/Public.png?raw=true)
+
+#### General Police Officer
+A general police officer is responsible to deal with cases by himself. He has the access to the DV/SA statistics and livestreams.
+![general](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Userflow/General.png?raw=true)
 
 
-#### Task Name
-A user flow is the path a user takes through a website to complete a logical task. This are at a much more detailed level than a high-level user scenario. Include the related diagram for this task user flow but also have a full-size, high resolution version in your documentation. Link to this high res version here too.
+#### Executive Officers
+A police executive is in charge of the general police officers. He has the access to the detailed statistics, including the informations of each cases, the cases addressed by certain general officer, as well as the feedback from the public. He is responsible to review the suggestions from public and have conference with other executive officers/supervisors to improve the policies. Those improvement will be announced via livestream.
+![executive](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Userflow/Executive.png?raw=true)
 
-
-#### Task Name
-A user flow is the path a user takes through a website to complete a logical task. This are at a much more detailed level than a high-level user scenario. Include the related diagram for this task user flow but also have a full-size, high resolution version in your documentation. Link to this high res version here too.
+#### Supervisor Officers
+Supervisors are supposed to supervise executive officers, but not responsible to hold livestreams.
+![supervisor](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Userflow/Supervisor.png?raw=true)
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
 
 ### Wireframes
-Page schematics or screen blueprints. Should outline what the experience looks like with a low-fidelity representation (for example, don’t worry about styling the interface).
+#### _Public_
+![public](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Wireframes/Public:%20Victim.png?raw=true)
+
+#### _General Officer_
+![general](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Wireframes/General.png?raw=true)
+
+#### _Executive Officer_
+![exe](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Wireframes/Executive.png?raw=true)
+
+#### _Supervisor_
+![supervisor](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Wireframes/Supervisor.png?raw=true)
+
 
 ### Visual mockups
-A static high-fidelity visual design draft of a UI design. 
+![public/victim](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/UI/Public:Victim.png?raw=true)
+`(To be finished)`
+
+
 ### Interactive mockups 
-Screenshots and link(s) to an interactive prototype of your design.
+~~Screenshots and link(s) to an interactive prototype of your design.~~
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
