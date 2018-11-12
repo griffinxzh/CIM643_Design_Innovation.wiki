@@ -12,7 +12,6 @@
 * [Audit of Design Precedents](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#audit-of-design-precedents)
 * [Heuristic Review](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#heuristic-review)
 * [Stakeholders Mapping](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#stakeholders-mapping)
-* [COURAGE Roundtable Meeting](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#courage-roundtable-meeting)
 * [User Interviews and Observations](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-interviews-and-observations)
 
 ➢ [Modeling](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-modeling)
@@ -79,6 +78,21 @@ This project aims to break the gender stereotypes by designing a AI-assisted use
 Although this interaction design project didn’t directly address the DV/SA problem, it is a good example of stopping the gender bias in our daily lives.  Since that almost everyone needs voice assistants, the “stop gender bias” campaign can get a lot of people involved, so it has a long-term influence  in changing the our “social-norm” as Rosie indicated.
 ![ava](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Design%20Precedents/AVA.png?raw=true)
 
+#### 🔹COURAGE Roundtable Meeting
+In the COURAGE roundtable meeting, we inspected two survey questionnaires (the main purpose of which is to see how well the DV/SA problem is addressed with), one is for the victims/survivors and the other one is for the advocacy/service providers.
+We went through all the questions and find out something needs to be modified.
+
+##### _Victim_
+![victim1](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/COURAGE%20Roundtable%20Meeting/Victim1.jpg?raw=true)
+![victim2](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/COURAGE%20Roundtable%20Meeting/Victim2.jpg?raw=true)
+![victim3](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/COURAGE%20Roundtable%20Meeting/Victim3.jpg?raw=true)
+#### _Advocacy_
+![advocacy1](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/COURAGE%20Roundtable%20Meeting/Advocacy1.jpg?raw=true)
+![advocacy2](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/COURAGE%20Roundtable%20Meeting/Advocacy2.jpg?raw=true)
+![advocacy3](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/COURAGE%20Roundtable%20Meeting/Advocacy3.jpg?raw=true)
+
+
+
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
 
@@ -90,8 +104,8 @@ Summarize your team’s heuristic review of existing ‘competitor’ products.
 ### Stakeholders Mapping
 ![Stakeholder mapping](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Stakeholder%20Mapping/IMG_7357.JPG?raw=true)
 
-### COURAGE Roundtable Meeting
-(TBD)
+
+
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
