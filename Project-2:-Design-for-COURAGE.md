@@ -269,7 +269,7 @@ _(Transcribed)_
 
 ## ➢ Modeling
 ### Audience
-Our audience for the Accountability App are victims of DV/SA who were treated poorly/not taken seriously by law enforcement, law enforcement officers (but mainly police executives), and members of the concerned general public.
+Our audience for the Liability App are victims of DV/SA who were treated poorly/not taken seriously by law enforcement, law enforcement officers (but mainly police executives), and members of the concerned general public.
 
 ### Personas
 ![general](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Personas/General.png?raw=true)
