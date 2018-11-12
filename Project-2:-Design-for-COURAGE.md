@@ -15,6 +15,7 @@
 * [User Interviews and Observations](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-interviews-and-observations)
 
 ➢ [Modeling](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-modeling)
+* 
 
 ## ➢ Project Overview
 ### Purpose
@@ -222,20 +223,15 @@ _(Transcribed)_
 ### Audience
 Our audience for the Accountability App are victims of DV/SA who were treated poorly/not taken seriously by law enforcement, law enforcement officers (but mainly police executives), and members of the concerned general public.
 
-Personas
-Persona Name
-Describe the type of person you are designing this for. Include full persona documentation (based on empathy mapping) or at least an overview of each persona plus links to the complete diagram/visual for this persona.
-Persona Name
-Describe the type of person you are designing this for. Include full persona documentation (based on empathy mapping) or at least an overview of each persona plus links to the complete diagram/visual for this persona.
-Persona Name
-Describe the type of person you are designing this for. Include full persona documentation (based on empathy mapping) or at least an overview of each persona plus links to the complete diagram/visual for this persona.
+### Personas
 
-Concept Map
+
+### Concept Map
 A visual that shows how your ideas/concepts are interrelated (examples).
 This may include representing domain factors beyond individual users and customers.
 
-Requirements Definition
-User Scenarios (Context Scenarios)
+## ➢ Requirements Definition
+### User Scenarios (Context Scenarios)
 Scenarios or stories about the ideal user experiences explain how the product fits into each persona's life and environment, and how it helps them achieve their goals. You should have at least a couple scenarios for each persona.
 Scenario Name
 Describe a sample scenarios for how this product would actually be used and from the perspective of one of your user persona(s). Use visuals including Storyboards and media such as Animatics and other video/time-based media.
@@ -243,11 +239,12 @@ Scenario Name
 Describe a sample scenarios for how this product would actually be used and from the perspective of one of your user persona(s). Use visuals including Storyboards and media such as Animatics and other video/time-based media.
 Scenario Name
 Describe a sample scenarios for how this product would actually be used and from the perspective of one of your user persona(s). Use visuals including Storyboards and media such as Animatics and other video/time-based media.
-Requirements (Design Considerations)
-Describe necessary capabilities of the product. What are the key factors that drive your design solution. For example: what are the functional and data needs, user mental models, design imperatives, product vision, business requirements, technology needed? 
 
+### Requirements (Design Considerations)
+Describe necessary capabilities of the product. What are the key factors that drive your design solution. For example: what are the functional and data needs, user mental models, design imperatives, product vision, business requirements, technology needed? 
 Diagrams are welcome and encouraged throughout this section.
-Key Functionality
+
+### Key Functionality
 What are the key factors that drive your design solution?
 What should a user be able to do? When (how quickly) can they do it?
 What are key features that the app must have in order for the user to successfully use it?
@@ -257,28 +254,30 @@ If the user creates entries of any kind (e.g., bookmarks), what are the limitati
 Generalize these ideas, and be as detailed and thorough as you can—because errors or misunderstandings here will mean extra work and rewriting code down the road.
 What does the application do? What application states (high-level descriptions of core user scenarios) will the user encounter (a) the first time using site, (b) when creating ___, (c) when doing X, Y, or Z)? Consider the type of feedback a user should receive with each event.
 
-Design Framework
-Sitemap 
-A detailed model of a product’s content. 
-User Flows
-Task Name
+## ➢ Design Framework
+### Sitemap 
+A detailed model of a product’s content.
+ 
+### User Flows
+#### Task Name
 A user flow is the path a user takes through a website to complete a logical task. This are at a much more detailed level than a high-level user scenario. Include the related diagram for this task user flow but also have a full-size, high resolution version in your documentation. Link to this high res version here too.
 
 
-Task Name
+#### Task Name
 A user flow is the path a user takes through a website to complete a logical task. This are at a much more detailed level than a high-level user scenario. Include the related diagram for this task user flow but also have a full-size, high resolution version in your documentation. Link to this high res version here too.
 
 
-Task Name
+#### Task Name
 A user flow is the path a user takes through a website to complete a logical task. This are at a much more detailed level than a high-level user scenario. Include the related diagram for this task user flow but also have a full-size, high resolution version in your documentation. Link to this high res version here too.
 
 
 
-Wireframes
+### Wireframes
 Page schematics or screen blueprints. Should outline what the experience looks like with a low-fidelity representation (for example, don’t worry about styling the interface).
-Visual mockups
+
+### Visual mockups
 A static high-fidelity visual design draft of a UI design. 
-Interactive mockups 
+### Interactive mockups 
 Screenshots and link(s) to an interactive prototype of your design.
 
 
