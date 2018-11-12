@@ -1,4 +1,4 @@
-# Title of Project
+# Liability App
 **Team:** Laura Miller, Zihan Xu, Hal Milenkovic, Damian Gonzalez
 <br>**Date Created:**       Oct 17th, 2018</br>
 <br>**Date Last Updated:**	Nov 11th, 2018</br>
@@ -12,10 +12,28 @@
 * [Audit of Design Precedents](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#audit-of-design-precedents)
 * [Heuristic Review](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#heuristic-review)
 * [Stakeholders Mapping](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#stakeholders-mapping)
+* [COURAGE Roundtable Meeting](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#courage-roundtable-meeting)
 * [User Interviews and Observations](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-interviews-and-observations)
 
 ➢ [Modeling](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-modeling)
-* 
+* [Audience](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#audience)
+* [Personas](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#personas)
+* [How Might We](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#how-might-we)
+* [Concept Map](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#concept-map)
+
+➢[Requirement Definition](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-requirements-definition)
+* [User Scenarios](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-scenarios-context-scenarios)
+* [Requirements (Design Considerations)](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#requirements-design-considerations)
+* [Key Functionality](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#key-functionality)
+
+➢ [Design Framework](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-design-framework)
+* [Sitemap](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#sitemap)
+* [User Flows](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-flows)
+* [Wireframes](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#wireframes)
+* [Visual Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#visual-mockups)
+* [Interactive Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#interactive-mockups)
+
+
 
 ## ➢ Project Overview
 ### Purpose
@@ -32,6 +50,10 @@ Include a list of goals for this project.
 An actual list.
 Item number 3 would be here...
 And so forth.
+
+
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+
 
 <br>
 ## ➢ Research</br>
@@ -57,12 +79,21 @@ This project aims to break the gender stereotypes by designing a AI-assisted use
 Although this interaction design project didn’t directly address the DV/SA problem, it is a good example of stopping the gender bias in our daily lives.  Since that almost everyone needs voice assistants, the “stop gender bias” campaign can get a lot of people involved, so it has a long-term influence  in changing the our “social-norm” as Rosie indicated.
 ![ava](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Design%20Precedents/AVA.png?raw=true)
 
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+
+
+
 ### Heuristic Review
 (TBD)
 Summarize your team’s heuristic review of existing ‘competitor’ products.
 
 ### Stakeholders Mapping
 ![Stakeholder mapping](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Stakeholder%20Mapping/IMG_7357.JPG?raw=true)
+
+### COURAGE Roundtable Meeting
+(TBD)
+
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
 
 ### User Interviews and Observations
@@ -216,6 +247,7 @@ _(Transcribed)_
 * Data counting (city of Miami
 * App give people the opportunity to see statistic stand point, 
 
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
 
 
@@ -226,11 +258,20 @@ Our audience for the Accountability App are victims of DV/SA who were treated po
 ### Personas
 
 
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+
+
+### How Might We
+
 ### Concept Map
 A visual that shows how your ideas/concepts are interrelated (examples).
 This may include representing domain factors beyond individual users and customers.
-
-## ➢ Requirements Definition
+
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+
+
+<br>
+## ➢ Requirements Definition</br>
 ### User Scenarios (Context Scenarios)
 Scenarios or stories about the ideal user experiences explain how the product fits into each persona's life and environment, and how it helps them achieve their goals. You should have at least a couple scenarios for each persona.
 Scenario Name
@@ -239,6 +280,9 @@ Scenario Name
 Describe a sample scenarios for how this product would actually be used and from the perspective of one of your user persona(s). Use visuals including Storyboards and media such as Animatics and other video/time-based media.
 Scenario Name
 Describe a sample scenarios for how this product would actually be used and from the perspective of one of your user persona(s). Use visuals including Storyboards and media such as Animatics and other video/time-based media.
+
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+
 
 ### Requirements (Design Considerations)
 Describe necessary capabilities of the product. What are the key factors that drive your design solution. For example: what are the functional and data needs, user mental models, design imperatives, product vision, business requirements, technology needed? 
@@ -254,7 +298,12 @@ If the user creates entries of any kind (e.g., bookmarks), what are the limitati
 Generalize these ideas, and be as detailed and thorough as you can—because errors or misunderstandings here will mean extra work and rewriting code down the road.
 What does the application do? What application states (high-level descriptions of core user scenarios) will the user encounter (a) the first time using site, (b) when creating ___, (c) when doing X, Y, or Z)? Consider the type of feedback a user should receive with each event.
 
-## ➢ Design Framework
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+
+
+<br>
+## ➢ Design Framework</br>
+
 ### Sitemap 
 A detailed model of a product’s content.
  
@@ -270,6 +319,7 @@ A user flow is the path a user takes through a website to complete a logical tas
 #### Task Name
 A user flow is the path a user takes through a website to complete a logical task. This are at a much more detailed level than a high-level user scenario. Include the related diagram for this task user flow but also have a full-size, high resolution version in your documentation. Link to this high res version here too.
 
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
 
 ### Wireframes
@@ -280,4 +330,5 @@ A static high-fidelity visual design draft of a UI design.
 ### Interactive mockups 
 Screenshots and link(s) to an interactive prototype of your design.
 
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
