@@ -18,7 +18,7 @@
 
 ## ➢ Project Overview
 ### Purpose
-Design a system to enhance how law enforcement and communities in which they police, handle  sexual assault and domestic violence. To break down gender bias and to createa more aware and trauma informed law enforcement-community alliance. 
+Design a system to enhance how law enforcement and communities in which they police, handle  sexual assault and domestic violence. To break down gender bias and to create a more aware and trauma informed law enforcement-community alliance.”
 
 ### Objective
 The key problem you are trying to address with your design including its intended audience. Identify the scope of the project.
@@ -158,13 +158,70 @@ During the roundtable meeting, there was a lot of talk about “a trauma informe
 * How do we as a community create more of an aware and intersectional gender lens? What is the greatest barrier to tackling this issue?
 
 #### Interview Findings and Observations
+_(Transcribed)_
+<br>📌PROBLEMS</br>
+* Survey (there are no effective ways to collect data from public)
+* People don’t reply email surveys
+* not by email, how to get to them
+* Some surveys are traumatizing to interviewees
+
+📌COURAGE
+* Work with survivors
+* Gap between survivor and the law en~
+* COURAGE is to narrow that gap
+* Well-known accessible police force
+
+
+📌POLICE & COMMUNITY
+* General level to respond
+* Different community ~ different ways to respond/help particular communities
+     - Black community
+     - LGBT community (safe 
+     - People of color
+* Training Toolkits
+* Establish a guideline 
+* Key principles
+
+* community itself needs counsellors
+* Hiring people who are knowledgeable to deal with survivors
+
+📌Victims can’t trust the police 
+* so they don’t call the police
+* give instructions on how to do it. (phone, internet,
+* One stop shop (combine all resources)
+* Training modules
+* Community location
+
+📌BETWEEN OFFICERS 
+* partner~ assaulted (stripped away from them)
+* No longer have weapon
+* Be fired
+* off the force till case completed
+
+📌CHIEF POLICE OFFICERS
+* driven by meeting > connect to community
+* Public may only have 5~10 min to meet him
+* Entirely working on DV 
+
+
+
+📌FOR SOME VICTIMS 
+* Homeless: traumatic experience,
+* Low income/ woman of color  don’t have  connect to law en~/resources
+* Computer at shelter,
+* How do we reach out to those on the street who didn’t have a phone or tablet
+
+📌POSSIBLE SOLUTIONS
+* Data counting (city of Miami
+* App give people the opportunity to see statistic stand point, 
 
 
 
 
 ## ➢ Modeling
 ### Audience
-Who are you targeting with your design solution? (This should be at least alluded to in the Objective section and then further described here.)
+Our audience for the Accountability App are victims of DV/SA who were treated poorly/not taken seriously by law enforcement, law enforcement officers (but mainly police executives), and members of the concerned general public.
+
 Personas
 Persona Name
 Describe the type of person you are designing this for. Include full persona documentation (based on empathy mapping) or at least an overview of each persona plus links to the complete diagram/visual for this persona.
