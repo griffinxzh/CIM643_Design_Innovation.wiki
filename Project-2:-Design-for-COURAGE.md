@@ -413,7 +413,8 @@ Supervisors are supposed to supervise executive officers, but not responsible to
 
 
 ### Interactive mockups 
-~~Screenshots and link(s) to an interactive prototype of your design.~~
+[Liability App](https://sketch.cloud/s/PxeWj/jggavd7/play)
+
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
