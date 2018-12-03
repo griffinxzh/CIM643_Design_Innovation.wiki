@@ -19,7 +19,7 @@ ___
 ➢ [Modeling](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-modeling)
 * [Audience](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#audience)
 * [Personas](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#personas)
-* [IDEO](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#ideo)
+* [IDEO's Design Method](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#ideo)
 * [Concept Map](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#concept-map)
 
 ➢[Requirement Definition](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-requirements-definition)
@@ -279,7 +279,7 @@ Our audience for the Liability App are victims of DV/SA who were treated poorly/
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
 
-### IDEO
+### IDEO's Design Method
 #### _Share Inspiring Stories→ Insights_
 ![story+ insight](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/IDEO/IDEO.jpg?raw=true)
 
