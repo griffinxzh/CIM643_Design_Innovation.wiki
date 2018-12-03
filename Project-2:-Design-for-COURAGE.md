@@ -1,7 +1,7 @@
 # Accountability App
 **Team:** Laura Miller, Zihan Xu, Hal Milenkovic, Damian Gonzalez
 <br>**Date Created:**       Oct 17th, 2018</br>
-<br>**Date Last Updated:**	Nov 16th, 2018</br>
+<br>**Date Last Updated:**	Dec 3rd, 2018</br>
 
 ___
 **INDEX**
