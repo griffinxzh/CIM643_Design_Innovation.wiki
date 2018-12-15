@@ -41,16 +41,15 @@ ___
 Design a system to enhance how law enforcement and communities in which they police, handle  sexual assault and domestic violence. To break down gender bias and to create a more aware and trauma informed law enforcement-community alliance.”
 
 ### Objective
-The key problem you are trying to address with your design including its intended audience. Identify the scope of the project.
-
-Example structure: “For (your target consumers) who (have a specific need or opportunity), 
-(your product or service) will (provide this solution). Different from (competitors), (your product) (has this unique advantage) and (offers this type of answers to consumers’ problems).
+Objective
+For victims of DV/SA who were treated poorly by law enforcement, Accountability App will keep law enforcement accountable to their actions. Accountability App uses police data and close interaction with the public to make sure law enforcement are making the changes they promise.
 
 The main goals for this project are:
-Include a list of goals for this project.
-An actual list.
-Item number 3 would be here...
-And so forth.
+Give the public better access to statistics & demographics/infographics
+Give people who were victimized or not taken seriously by law enforcement a way to give feedback on how their case was handled, which will be viewed by the executive police officers and supervisors.
+Let the general public give their opinions on how the police should improve their practices
+Give the police a way to tell the public what changes they are making by livestream.
+
 
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
