@@ -38,8 +38,8 @@ ___
 
 ➢ [CHI Submission](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3:-COURAGE-Accountability#-chi-submission)
 * [Abstract of Paper](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#abstract)
-* [Poster]()
-* [Video]()
+* [Poster](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3:-COURAGE-Accountability#poster)
+* [Video](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#video)
 
 
 ___
