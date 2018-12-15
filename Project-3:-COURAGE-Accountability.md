@@ -423,8 +423,8 @@ Supervisors are supposed to supervise executive officers, but not responsible to
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
-<br>
-## ➢ CHI Submission </br>
+
+## ➢ CHI Submission
 
 ### Abstract
 (Problems)
