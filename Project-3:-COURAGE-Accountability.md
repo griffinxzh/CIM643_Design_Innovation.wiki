@@ -439,5 +439,6 @@ Our application came into fruition when we realized that there was a necessity f
 Our application is an innovative methodological contribution. Stakeholders can see the potential in this new ability to communicate, and believe it would scale to more policing issues and a wider scope.
 
 ### Poster
-
+![poster](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Poster%20-%20Accountability%20App.jpg?raw=true)
 ### Video
+[Accoutability App](https://www.youtube.com/watch?v=s0Zm0CWNG4U)
