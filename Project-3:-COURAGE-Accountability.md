@@ -7,16 +7,16 @@ ___
 **INDEX**
 
 ➢ [Brief: What Progress Did We Make](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3:-COURAGE-Accountability#-brief-what-progress-did-we-make)
-<br>➢ [Project Overview](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-project-overview)</br>
-* [Purpose](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#purpose)
-* [Objective](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#objective)
+<br>➢ [Project Overview](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3:-COURAGE-Accountability#-project-overview)</br>
+* [Purpose](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#purpose)
+* [Objective](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#objective)
 
-➢ [Research](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-research) 
-* [Audit of Design Precedents](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#audit-of-design-precedents)
-* [Competitive Analysis](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#competitive-analysis)
-* [Heuristic Review](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#heuristic-review)
-* [Stakeholders Mapping](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#stakeholders-mapping)
-* [User Interviews and Observations](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-interviews-and-observations)
+➢ [Research](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#-research) 
+* [Audit of Design Precedents](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#audit-of-design-precedents)
+* [Competitive Analysis](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#competitive-analysis)
+* [Heuristic Review](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#heuristic-review)
+* [Stakeholders Mapping](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#stakeholders-mapping)
+* [User Interviews and Observations](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#user-interviews-and-observations)
 
 ➢ [Modeling](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-modeling)
 * [Audience](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#audience)
@@ -62,7 +62,7 @@ Give the police a way to tell the public what changes they are making by livestr
 
 
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 
 <br>
@@ -71,7 +71,7 @@ Give the police a way to tell the public what changes they are making by livestr
 
 #### [🔹Gender Equality Index(Data Visualization) ](https://eige.europa.eu/gender-equality-index/2015)
 _(Client: European Institute for Gender Equality/EIGE)_
-![GEI(https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Design%20Precedents/GEI.png?raw=true)
+![GEI](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Design%20Precedents/GEI.png?raw=true)
 <br>The Gender Equality Index is a unique measurement tool that synthesizes the complexity of gender equality as a multi-dimensional concept into a user-friendly and easily interpretable measure. The European Institute for Gender Equality undertook the task of constructing a composite indicator that reflects the multifaceted reality of gender equality, and is specifically tailored towards the policy framework of the EU.</br>
 
 This project provides us with a good template of how we display and visualize the data we collected, and it could be served as a guideline for authorities to make policies  according to what needs to be improved.  Besides, it could be educational to help the public understand the overall situation. 
@@ -84,7 +84,7 @@ Whenever Apple has a new product to publicize, a conference will be hold and it'
 It allows members of the public to oversee/review the police
 
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 ### Competitive Analysis
 Our greatest competitor is the amount of work police departments already have. With all the meetings and work in general involved in law enforcement agencies, they may not have time to review the public’s suggestions or host a regular live stream.
@@ -98,7 +98,7 @@ There are no existing ‘competitor’ products currently, in the field of techn
 
 
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 
 ### User Interviews and Observations
@@ -136,6 +136,7 @@ There are no existing ‘competitor’ products currently, in the field of techn
 * Are the resources addressing to the victims affordable to most people? 
 * Is there any ways that the law enforcement to DV/SA can reach out to the potential victims in advance, rather than wait until someone is assaulted? Do you think it will help to reduce those incidents?
 
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 #### Interview Findings and Observations
 _(Transcribed)_
@@ -176,7 +177,7 @@ _(Transcribed)_
 * Hackthon (potential tech support)
 * How to Maintain Privacy and get data at the same time
 * People get sexual ~ but don’t want to come forward, cuz it’s so traumatic, But as a group (e.g.: 4) people they might more willing to come forward > 1 person alone
-
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 _______
 **_2. 🔸 Damian Gonzalez_**
 * Damian Gonzalez is a second-year law student at the University of Miami School of Law with an interest in public policy, litigation, and government. He graduated cum laude from the University of Florida with degrees in Journalism and Political Science with an emphasis in American Politics. Damian Gonzalez is a part of the COURAGE in Policing Project works to enhance the law enforcement response to domestic violence and sexual assault, in partnership with community-based organizations, police departments, and national leaders.
@@ -193,6 +194,8 @@ During the roundtable meeting, there was a lot of talk about “a trauma informe
 * How effectively are victims connected to the services that they need? How often is there follow up to these victims?
 * How do we reach out to communities in advance? (During the roundtable meeting, it was brought up that in some communities there are issues with going to the police or seeking any kind of refuge for sexual assault “it’s considered a crime in itself to tell someone”, how do we tackle this issue?)
 * How do we as a community create more of an aware and intersectional gender lens? What is the greatest barrier to tackling this issue?
+
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 #### Interview Findings and Observations
 _(Transcribed)_
@@ -252,7 +255,7 @@ _(Transcribed)_
 * Data counting (city of Miami
 * App give people the opportunity to see statistic stand point, 
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 
 
@@ -265,14 +268,14 @@ Our audience for the Liability App are victims of DV/SA who were treated poorly/
 ![chief](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Personas/Chief.png?raw=true)
 ![victim](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Personas/Victim.png?raw=true)
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 
 ### IDEO's Design Method
 #### _Share Inspiring Stories→ Insights_
 ![story+ insight](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/IDEO/IDEO.jpg?raw=true)
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 #### _How Might We_
 How might we encourage communication between homeless shelters and domestic violence shelters? -Use of technology and developing apps for them specifically
@@ -300,8 +303,7 @@ How might we use technology to reach multiple communities?
 
 
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
-
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 ### Concept Map
 ![concept map](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Concept%20Map/Concept%20Map.jpg?raw=true)
@@ -313,7 +315,7 @@ These users are intertwined and they all have very different needs that rely on 
 
 
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 
 <br>
@@ -333,7 +335,7 @@ Police officer is utilizing the Live Stream feature within the application:
 ![police](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Scenarios/policeOfficer.png?raw=true)
 
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 
 ### Requirements (Design Considerations)
@@ -352,7 +354,7 @@ What are the key factors that drive your design solution?
 * A member of the public should be able to use the application as a front end to link to the live streams.
 
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 
 <br>
@@ -379,7 +381,7 @@ A police executive is in charge of the general police officers. He has the acces
 Supervisors are supposed to supervise executive officers, but not responsible to hold livestreams.
 ![supervisor](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Userflow/Supervisor.png?raw=true)
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 
 ### Wireframes
@@ -402,10 +404,10 @@ Supervisors are supposed to supervise executive officers, but not responsible to
 
 
 ### Interactive mockups 
-[Liability App](https://sketch.cloud/s/PxeWj/jggavd7/play)
+[Accountability App](https://sketch.cloud/s/PxeWj/jggavd7/play)
 
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
 
 
 ## ➢ CHI Submission
@@ -426,3 +428,5 @@ Our application is an innovative methodological contribution. Stakeholders can s
 ![poster](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Poster%20-%20Accountability%20App.jpg?raw=true)
 ### Video
 [Accoutability App](https://www.youtube.com/watch?v=s0Zm0CWNG4U)
+
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#accountability-app)
