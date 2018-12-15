@@ -36,6 +36,11 @@ ___
 * [Visual Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#visual-mockups)
 * [Interactive Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#interactive-mockups)
 
+➢ [CHI Submission](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3:-COURAGE-Accountability#-chi-submission)
+* [Abstract of Paper](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#abstract)
+* [Poster]()
+* [Video]()
+
 
 ___
 ## ➢ Brief: What progress did we make
