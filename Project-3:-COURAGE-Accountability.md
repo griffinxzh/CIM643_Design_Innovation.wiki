@@ -18,23 +18,22 @@ ___
 * [Stakeholders Mapping](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#stakeholders-mapping)
 * [User Interviews and Observations](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#user-interviews-and-observations)
 
-➢ [Modeling](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-modeling)
-* [Audience](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#audience)
-* [Personas](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#personas)
-* [IDEO's Design Method](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#ideo)
-* [Concept Map](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#concept-map)
+➢ [Modeling](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#-modeling)
+* [Audience](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#audience)
+* [Personas](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#personas)
+* [IDEO's Design Method](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#ideos-design-method)
+* [Concept Map](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#concept-map)
 
-➢[Requirement Definition](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-requirements-definition)
-* [User Scenarios](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-scenarios)
-* [Requirements (Design Considerations)](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#requirements-design-considerations)
-* [Key Functionality](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#key-functionality)
+➢[Requirement Definition](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#-requirements-definition)
+* [User Scenarios](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#user-scenarios)
+* [Requirements(Design Considerations)](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#requirements-design-considerations)
+* [Key Functionality](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#key-functionality)
 
-➢ [Design Framework](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-design-framework)
-* [Sitemap](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#sitemap)
-* [User Flows](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-flows)
-* [Wireframes](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#wireframes)
-* [Visual Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#visual-mockups)
-* [Interactive Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#interactive-mockups)
+➢ [Design Framework](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#-design-framework)
+* [User Flows](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#user-flows)
+* [Wireframes](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#wireframes)
+* [Visual Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#visual-mockups)
+* [Interactive Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#interactive-mockups)
 
 ➢ [CHI Submission](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3:-COURAGE-Accountability#-chi-submission)
 * [Abstract of Paper](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#abstract)
@@ -359,9 +358,6 @@ What are the key factors that drive your design solution?
 
 <br>
 ## ➢ Design Framework</br>
-
-### Sitemap 
-A detailed model of a product’s content.
  
 ### User Flows
 #### Member of Public
