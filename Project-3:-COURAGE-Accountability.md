@@ -396,7 +396,8 @@ Supervisors are supposed to supervise executive officers, but not responsible to
 
 ### Visual mockups
 ![public/victim](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/UI/Public:Victim.png?raw=true)
-`(To be finished)`
+![Police1](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/UI/Police.png?raw=true)
+![Police2](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/UI/Police2.png?raw=true)
 
 
 ### Interactive mockups 
