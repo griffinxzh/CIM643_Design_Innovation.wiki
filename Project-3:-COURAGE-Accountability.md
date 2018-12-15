@@ -5,6 +5,8 @@
 
 ___
 **INDEX**
+
+➢ [Brief: What Progress Did We Make](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-brief)
 <br>➢ [Project Overview](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-project-overview)</br>
 * [Purpose](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#purpose)
 * [Objective](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#objective)
@@ -36,6 +38,9 @@ ___
 
 
 ___
+## ➢ Brief: What progress did we make
+For the 3rd project, the group of Accountability App pushed the project further. Comparing to what is done in project #2 (the original version of Accountability App), we finished the back-end part where police officers can log-in with their badge numbers to view the statistics. We also made an introductory video and finished our paper and poster.
+
 ## ➢ Project Overview
 ### Purpose
 Design a system to enhance how law enforcement and communities in which they police, handle  sexual assault and domestic violence. To break down gender bias and to create a more aware and trauma informed law enforcement-community alliance.”
@@ -417,3 +422,10 @@ Supervisors are supposed to supervise executive officers, but not responsible to
 
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
+
+
+## ➢ CHI Submission 
+
+### Abstract
+### Poster
+### Video
