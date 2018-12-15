@@ -41,7 +41,6 @@ ___
 Design a system to enhance how law enforcement and communities in which they police, handle  sexual assault and domestic violence. To break down gender bias and to create a more aware and trauma informed law enforcement-community alliance.”
 
 ### Objective
-Objective
 For victims of DV/SA who were treated poorly by law enforcement, Accountability App will keep law enforcement accountable to their actions. Accountability App uses police data and close interaction with the public to make sure law enforcement are making the changes they promise.
 
 The main goals for this project are:
