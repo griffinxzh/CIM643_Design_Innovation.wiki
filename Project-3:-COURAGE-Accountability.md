@@ -71,37 +71,17 @@ Give the police a way to tell the public what changes they are making by livestr
 
 #### [🔹Gender Equality Index(Data Visualization) ](https://eige.europa.eu/gender-equality-index/2015)
 _(Client: European Institute for Gender Equality/EIGE)_
+![GEI(https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Design%20Precedents/GEI.png?raw=true)
 <br>The Gender Equality Index is a unique measurement tool that synthesizes the complexity of gender equality as a multi-dimensional concept into a user-friendly and easily interpretable measure. The European Institute for Gender Equality undertook the task of constructing a composite indicator that reflects the multifaceted reality of gender equality, and is specifically tailored towards the policy framework of the EU.</br>
 
 This project provides us with a good template of how we display and visualize the data we collected, and it could be served as a guideline for authorities to make policies  according to what needs to be improved.  Besides, it could be educational to help the public understand the overall situation. 
-![GEI](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Design%20Precedents/Gender%20Equality%20Index.png?raw=true)
 
-#### [🔹Tea Consent(Educational Video)](https://www.youtube.com/watch?v=oQbei5JGiT8)
+#### 🔹Apple Keynote
+![Apple](https://dwgyu36up6iuz.cloudfront.net/heru80fdn/image/upload/c_fill,d_placeholder_wired.png,fl_progressive,g_face,h_450,q_80,w_800/v1496709217/wired_here-s-everything-apple-announced-at-wwdc-2017.jpg)
+Whenever Apple has a new product to publicize, a conference will be hold and it's accessible via livestream.
 
-The video use tea as humorous analogy to educate people that you can’t force someone to do something.
-
-This video is a good example of educational materials. From this video, we saw the potential of making a series of similar educational videos and put them onto a bigger platform to make it more accessible to the public. Besides it can also be put into textbooks for children and teach them about DV/SA from a young age. 
-![tea consent](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Design%20Precedents/Tea%20Consent.png?raw=true)
-
-#### [🔹 AVA - A Gender Neutral Voice Assistant ](https://www.behance.net/gallery/42502783/AVA-A-gender-neutral-Voice-Assistant)
-This project aims to break the gender stereotypes by designing a AI-assisted user experience. Nowadays in our daily live, usually the voice assistance (e.g.: Siri, Alexa) has a female voice, and the stereotypes about gender (e.g.: men are better leaders, women has better empathy) still exist. By creating a voice assistants’ community, this project ignores the stereotype of gender by connecting the users to the a group of smart voice assistants regardless of their gender and focus more on their specialties.
-
-Although this interaction design project didn’t directly address the DV/SA problem, it is a good example of stopping the gender bias in our daily lives.  Since that almost everyone needs voice assistants, the “stop gender bias” campaign can get a lot of people involved, so it has a long-term influence  in changing the our “social-norm” as Rosie indicated.
-![ava](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/Design%20Precedents/AVA.png?raw=true)
-
-#### 🔹COURAGE Roundtable Meeting
-In the COURAGE roundtable meeting, we inspected two survey questionnaires (the main purpose of which is to see how well the DV/SA problem is addressed with), one is for the victims/survivors and the other one is for the advocacy/service providers.
-We went through all the questions and find out something needs to be modified.
-
-##### _Victim_
-![victim1](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/COURAGE%20Roundtable%20Meeting/Victim1.jpg?raw=true)
-![victim2](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/COURAGE%20Roundtable%20Meeting/Victim2.jpg?raw=true)
-![victim3](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/COURAGE%20Roundtable%20Meeting/Victim3.jpg?raw=true)
-#### _Advocacy_
-![advocacy1](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/COURAGE%20Roundtable%20Meeting/Advocacy1.jpg?raw=true)
-![advocacy2](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/COURAGE%20Roundtable%20Meeting/Advocacy2.jpg?raw=true)
-![advocacy3](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/COURAGE%20Roundtable%20Meeting/Advocacy3.jpg?raw=true)
-
+#### 🔹Civilian Review Boards
+It allows members of the public to oversee/review the police
 
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
