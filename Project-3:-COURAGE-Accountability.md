@@ -6,7 +6,7 @@
 ___
 **INDEX**
 
-➢ [Brief: What Progress Did We Make](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-brief)
+➢ [Brief: What Progress Did We Make](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3:-COURAGE-Accountability#-brief-what-progress-did-we-make)
 <br>➢ [Project Overview](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-project-overview)</br>
 * [Purpose](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#purpose)
 * [Objective](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#objective)
