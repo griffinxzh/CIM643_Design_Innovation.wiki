@@ -39,7 +39,7 @@ ___
 
 ___
 ## ➢ Brief: What progress did we make
-For the 3rd project, the group of Accountability App pushed the project further. Comparing to what is done in project #2 (the original version of Accountability App), we finished the back-end part where police officers can log-in with their badge numbers to view the statistics. We also made an introductory video and finished our paper and poster.
+This time the group of Accountability App pushed the project further. Comparing to what is done in project #2 (the original version of Accountability App), we finished the back-end part where police officers can log-in with their badge numbers to view the statistics. We also made an introductory video and finished our paper and poster.
 
 ## ➢ Project Overview
 ### Purpose
@@ -423,9 +423,21 @@ Supervisors are supposed to supervise executive officers, but not responsible to
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#liability-app)
 
-
-## ➢ CHI Submission 
+<br>
+## ➢ CHI Submission </br>
 
 ### Abstract
+(Problems)
+Lack of effective communication between law enforcement and the communities in which they are supposed to “protect and serve”, has become the forefront of our study. The community develops a lack of trust of law enforcement officers due to poor practices which arise from this lack of communication and understanding of the community’s needs. Nowadays, quantities of domestic violence and sexual assault (DV/SA) problems are still not properly addressed by the law enforcement, and victims sometimes don’t know who to turn to.
+(Solution)
+Our solution is to design a communication system where communities can provide feedback to law enforcement, while also letting law enforcement  discuss their practices with the community. Overall, this would allow trust between law enforcement and communities to be amended.
+(Approach) 
+As we worked closely with the Community Oriented and United Responses to Address Gender Violence and Equality (COURAGE) in Policing Project team, we determined what issues the police and local communities needed to be addressed. We discussed in depth about questionnaires at COURAGE’s roundtable meeting, informing us about how traumatizing questions are often improperly asked to victims and how to improve practices in law enforcement. Afterwards, stakeholders shared stories and cases. We generated insights from those stories about what aspects we could potentially work on. Once we had figured out who our potential users would be, we determined what sort of application would best suit their needs. To inform the design of our application, we looked at other applications and services that worked in similar ways.
+(Findings)
+Our application came into fruition when we realized that there was a necessity for more communication between marginalized communities and local law enforcement agencies.
+(Contribution)
+Our application is an innovative methodological contribution. Stakeholders can see the potential in this new ability to communicate, and believe it would scale to more policing issues and a wider scope.
+
 ### Poster
+
 ### Video
