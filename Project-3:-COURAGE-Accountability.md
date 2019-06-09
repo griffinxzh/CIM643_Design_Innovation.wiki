@@ -11,7 +11,7 @@ ___
 * [Purpose](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#purpose)
 * [Objective](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#objective)
 
-➢ [Research](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#-research) 
+➢ [Research](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3:-COURAGE-Accountability#-research) 
 * [Audit of Design Precedents](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#audit-of-design-precedents)
 * [Competitive Analysis](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#competitive-analysis)
 * [Heuristic Review](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#heuristic-review)
