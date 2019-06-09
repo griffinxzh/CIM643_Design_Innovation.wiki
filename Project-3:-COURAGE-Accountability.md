@@ -61,7 +61,7 @@ Give the police a way to tell the public what changes they are making by livestr
 
 
 
-> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3:-COURAGE-Accountability)
+> [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3:-COURAGE-Accountability#accountability-app)
 
 
 <br>
