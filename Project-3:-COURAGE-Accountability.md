@@ -24,7 +24,7 @@ ___
 * [IDEO's Design Method](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#ideos-design-method)
 * [Concept Map](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#concept-map)
 
-➢[Requirement Definition](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#-requirements-definition)
+➢[Requirement Definition](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3:-COURAGE-Accountability#-requirements-definition)
 * [User Scenarios](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#user-scenarios)
 * [Requirements(Design Considerations)](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#requirements-design-considerations)
 * [Key Functionality](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3%3A-COURAGE-Accountability/_edit#key-functionality)
