@@ -5,34 +5,34 @@
 
 ___
 **INDEX**
-<br>➢ [Project Overview](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-project-overview)</br>
-* [Purpose](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#purpose)
-* [Objective](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#objective)
+<br>➢ [Project Overview](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#-project-overview)</br>
+* [Purpose](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#purpose)
+* [Objective](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#objective)
 
-➢ [Research](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-research) 
-* [Audit of Design Precedents](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#audit-of-design-precedents)
-* [Competitive Analysis](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#competitive-analysis)
-* [Heuristic Review](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#heuristic-review)
-* [Stakeholders Mapping](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#stakeholders-mapping)
-* [User Interviews and Observations](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-interviews-and-observations)
+➢ [Research](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#-research) 
+* [Audit of Design Precedents](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#audit-of-design-precedents)
+* [Competitive Analysis](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#competitive-analysis)
+* [Heuristic Review](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#heuristic-review)
+* [Stakeholders Mapping](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#stakeholders-mapping)
+* [User Interviews and Observations](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#user-interviews-and-observations)
 
-➢ [Modeling](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-modeling)
-* [Audience](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#audience)
-* [Personas](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#personas)
-* [IDEO's Design Method](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#ideo)
-* [Concept Map](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#concept-map)
+➢ [Modeling](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#-modeling)
+* [Audience](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#audience)
+* [Personas](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#personas)
+* [IDEO's Design Method](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#ideos-design-method)
+* [Concept Map](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#concept-map)
 
-➢[Requirement Definition](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-requirements-definition)
-* [User Scenarios](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-scenarios)
-* [Requirements (Design Considerations)](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#requirements-design-considerations)
-* [Key Functionality](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#key-functionality)
+➢[Requirement Definition](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#-requirements-definition)
+* [User Scenarios](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#user-scenarios)
+* [Requirements (Design Considerations)](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#requirements-design-considerations)
+* [Key Functionality](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#key-functionality)
 
-➢ [Design Framework](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#-design-framework)
-* [Sitemap](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#sitemap)
-* [User Flows](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#user-flows)
-* [Wireframes](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#wireframes)
-* [Visual Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#visual-mockups)
-* [Interactive Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2%3A-Design-for-COURAGE/_edit#interactive-mockups)
+➢ [Design Framework](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#-design-framework)
+* [Sitemap](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#sitemap)
+* [User Flows](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#user-flows)
+* [Wireframes](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#wireframes)
+* [Visual Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#visual-mockups)
+* [Interactive Mockups](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-2:-Design-for-COURAGE#interactive-mockups)
 
 
 ___
