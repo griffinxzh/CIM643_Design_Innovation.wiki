@@ -272,7 +272,7 @@ Our audience for the Liability App are victims of DV/SA who were treated poorly/
 
 ### IDEO's Design Method
 #### _Share Inspiring Stories→ Insights_
-![story+ insight](https://github.com/griffinxzh/CIM643_Design_Innovation/blob/master/Design%20for%20COURAGE/IDEO/IDEO.jpg?raw=true)
+![story+ insight](https://github.com/griffinxzh/CIM643_Design_Innovation/raw/master/Design%20for%20COURAGE/IDEO/IDEO.jpg?raw=true)
 
 > [back to top](https://github.com/griffinxzh/CIM643_Design_Innovation/wiki/Project-3:-COURAGE-Accountability#accountability-app)
 
